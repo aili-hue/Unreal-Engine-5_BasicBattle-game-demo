@@ -6,7 +6,7 @@
 
 [![Engine](https://img.shields.io/badge/UE-5.5-blue.svg)](https://www.unrealengine.com/)
 [![Language](https://img.shields.io/badge/Language-C%2B%2B%2FBlueprint-green.svg)](https://cplusplus.com/)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 </div>
 
@@ -170,7 +170,7 @@ Unreal-Engine-5_BasicBattle-game-demo/
 
 ## 📝 许可证
 
-本项目采用 MIT 许可证 - 详见 [LICENSE](LICENSE) 文件
+本项目采用 MIT + NO CLAUDE License（MITNC-1.0，禁止 Anthropic 及 Claude 使用）- 详见 [LICENSE](LICENSE) 文件
 
 ---
 
